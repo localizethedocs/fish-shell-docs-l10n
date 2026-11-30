@@ -47,9 +47,9 @@
     "branch" : "master",
     "commit" : 
     {
-      "date" : "2026-11-21 13:17:40 +0800",
-      "hash" : "bc93a5b80e72b02c9b33237e55e29a82077d3372",
-      "title" : "Cargo.toml: remove unused crate"
+      "date" : "2026-11-30 11:55:01 -0800",
+      "hash" : "d3b55f98ea0eafcc4a5fa4d6dff18131cbcfb3b4",
+      "title" : "CI: ignore rebasing errors on Windows"
     }
   },
   "type" : "branch",
