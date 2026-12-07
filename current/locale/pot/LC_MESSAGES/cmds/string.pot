@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fish-shell current\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-14 15:22+0000\n"
+"POT-Creation-Date: 2026-12-07 21:39+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -29,13 +29,13 @@ msgstr ""
 msgid ""
 "string collect [-a | --allow-empty] [-N | --no-trim-newlines] [STRING ...]\n"
 "string escape [-n | --no-quoted] [--style=] [STRING ...]\n"
-"string join [-q | --quiet] [-n | --no-empty] SEP [STRING ...]\n"
-"string join0 [-q | --quiet] [-n | --no-empty] [STRING ...]\n"
-"string length [-q | --quiet] [STRING ...]\n"
+"string join [-q | --quiet] [-n | --no-empty] [--] SEP [STRING ...]\n"
+"string join0 [-q | --quiet] [-n | --no-empty] [--] [STRING ...]\n"
+"string length [-q | --quiet] [-V | --visible] [STRING ...]\n"
 "string lower [-q | --quiet] [STRING ...]\n"
 "string match [-a | --all] [-e | --entire] [-i | --ignore-case]\n"
 "             [-g | --groups-only] [-r | --regex] [-n | --index]\n"
-"             [-q | --quiet] [-v | --invert]\n"
+"             [-q | --quiet] [-v | --invert] [(-m | --max-matches) MAX]\n"
 "             PATTERN [STRING ...]\n"
 "string pad [-r | --right] [-C | --center] [(-c | --char) CHAR] [(-w | --"
 "width) INTEGER]\n"
@@ -44,13 +44,16 @@ msgid ""
 "              [-q | --quiet] [STRING ...]\n"
 "string repeat [-N | --no-newline] [-q | --quiet] COUNT [STRING ...]\n"
 "string replace [-a | --all] [-f | --filter] [-i | --ignore-case]\n"
-"               [-r | --regex] [-q | --quiet] PATTERN REPLACE [STRING ...]\n"
+"               [-r | --regex] [(-m | --max-matches) MAX] [-q | --quiet]\n"
+"               PATTERN REPLACEMENT [STRING ...]\n"
 "string shorten [(-c | --char) CHARS] [(-m | --max) INTEGER]\n"
 "               [-N | --no-newline] [-l | --left] [-q | --quiet] "
 "[STRING ...]\n"
-"string split [(-f | --fields) FIELDS] [(-m | --max) MAX] [-n | --no-empty]\n"
+"string split [(-f | --fields) FIELDS [-a | --allow-empty]] [(-m | --max) "
+"MAX] [-n | --no-empty]\n"
 "             [-q | --quiet] [-r | --right] SEP [STRING ...]\n"
-"string split0 [(-f | --fields) FIELDS] [(-m | --max) MAX] [-n | --no-empty]\n"
+"string split0 [(-f | --fields) FIELDS [-a | --allow-empty]] [(-m | --max) "
+"MAX] [-n | --no-empty]\n"
 "              [-q | --quiet] [-r | --right] [STRING ...]\n"
 "string sub [(-s | --start) START] [(-e | --end) END] [(-l | --length) "
 "LENGTH]\n"
@@ -61,15 +64,15 @@ msgid ""
 "string upper [-q | --quiet] [STRING ...]"
 msgstr ""
 
-#: ../../../cmds/string.rst:40
+#: ../../../cmds/string.rst:41
 msgid "Description"
 msgstr ""
 
-#: ../../../cmds/string.rst:42
+#: ../../../cmds/string.rst:43
 msgid "``string`` performs operations on strings."
 msgstr ""
 
-#: ../../../cmds/string.rst:44
+#: ../../../cmds/string.rst:45
 msgid ""
 "*STRING* arguments are taken from the command line unless standard input is "
 "connected to a pipe or a file, in which case they are read from standard "
@@ -77,7 +80,7 @@ msgid ""
 "the command line and on standard input."
 msgstr ""
 
-#: ../../../cmds/string.rst:46
+#: ../../../cmds/string.rst:47
 msgid ""
 "Arguments beginning with ``-`` are normally interpreted as switches; ``--`` "
 "causes the following arguments not to be treated as switches even if they "
@@ -85,18 +88,18 @@ msgid ""
 "command line."
 msgstr ""
 
-#: ../../../cmds/string.rst:48
+#: ../../../cmds/string.rst:49
 msgid ""
 "Most subcommands accept a **-q** or **--quiet** switch, which suppresses the "
 "usual output but exits with the documented status. In this case these "
 "commands will quit early, without reading all of the available input."
 msgstr ""
 
-#: ../../../cmds/string.rst:50
+#: ../../../cmds/string.rst:51
 msgid "The following subcommands are available."
 msgstr ""
 
-#: ../../../cmds/string.rst:53
+#: ../../../cmds/string.rst:54
 msgid "\"collect\" subcommand"
 msgstr ""
 
@@ -142,11 +145,11 @@ msgid ""
 "argument. This can be used to prevent an argument from disappearing."
 msgstr ""
 
-#: ../../../cmds/string.rst:64 ../../../cmds/string.rst:82
-#: ../../../cmds/string.rst:100 ../../../cmds/string.rst:118
-#: ../../../cmds/string.rst:166 ../../../cmds/string.rst:190
-#: ../../../cmds/string.rst:214 ../../../cmds/string.rst:247
-#: ../../../cmds/string.rst:265 ../../../cmds/string.rst:283
+#: ../../../cmds/string.rst:65 ../../../cmds/string.rst:83
+#: ../../../cmds/string.rst:101 ../../../cmds/string.rst:119
+#: ../../../cmds/string.rst:167 ../../../cmds/string.rst:191
+#: ../../../cmds/string.rst:215 ../../../cmds/string.rst:248
+#: ../../../cmds/string.rst:266 ../../../cmds/string.rst:284
 msgid "Examples"
 msgstr ""
 
@@ -172,7 +175,7 @@ msgid ""
 "foobar"
 msgstr ""
 
-#: ../../../cmds/string.rst:71
+#: ../../../cmds/string.rst:72
 msgid "\"escape\" and \"unescape\" subcommands"
 msgstr ""
 
@@ -235,7 +238,7 @@ msgid ""
 "a1_20_b2_E6_85_A1_"
 msgstr ""
 
-#: ../../../cmds/string.rst:89
+#: ../../../cmds/string.rst:90
 msgid "\"join\" and \"join0\" subcommands"
 msgstr ""
 
@@ -321,7 +324,7 @@ msgid ""
 "- third"
 msgstr ""
 
-#: ../../../cmds/string.rst:107
+#: ../../../cmds/string.rst:108
 msgid "\"length\" subcommand"
 msgstr ""
 
@@ -374,7 +377,7 @@ msgid ""
 "2"
 msgstr ""
 
-#: ../../../cmds/string.rst:125
+#: ../../../cmds/string.rst:126
 msgid "\"lower\" subcommand"
 msgstr ""
 
@@ -390,7 +393,7 @@ msgid ""
 "already lowercase."
 msgstr ""
 
-#: ../../../cmds/string.rst:140
+#: ../../../cmds/string.rst:141
 msgid "\"match\" subcommand"
 msgstr ""
 
@@ -590,7 +593,7 @@ msgid ""
 "0"
 msgstr ""
 
-#: ../../../cmds/string.rst:155
+#: ../../../cmds/string.rst:156
 msgid "\"pad\" subcommand"
 msgstr ""
 
@@ -605,9 +608,9 @@ msgstr ""
 msgid ""
 "``string pad`` extends each *STRING* to the given visible width by adding "
 "*CHAR* to the left. That means the width of all visible characters added "
-"together, excluding escape sequences and accounting for :envvar:"
-"`fish_emoji_width` and :envvar:`fish_ambiguous_width`. It is the amount of "
-"columns in a terminal the *STRING* occupies."
+"together, excluding escape sequences and accounting "
+"for :envvar:`fish_emoji_width` and :envvar:`fish_ambiguous_width`. It is the "
+"amount of columns in a terminal the *STRING* occupies."
 msgstr ""
 
 #: ../../../cmds/string-pad.rst:5 ../../../cmds/string-shorten.rst:5
@@ -654,7 +657,7 @@ msgid ""
 "# Prints the current time on the right edge of the screen."
 msgstr ""
 
-#: ../../../cmds/string.rst:173 ../../../cmds/string.rst:197
+#: ../../../cmds/string.rst:174 ../../../cmds/string.rst:198
 msgid "See also"
 msgstr ""
 
@@ -670,7 +673,7 @@ msgid ""
 "used to show what fish thinks the width is."
 msgstr ""
 
-#: ../../../cmds/string.rst:179
+#: ../../../cmds/string.rst:180
 msgid "\"shorten\" subcommand"
 msgstr ""
 
@@ -779,7 +782,7 @@ msgid ""
 "padding to a specific width instead."
 msgstr ""
 
-#: ../../../cmds/string.rst:203
+#: ../../../cmds/string.rst:204
 msgid "\"repeat\" subcommand"
 msgstr ""
 
@@ -831,7 +834,7 @@ msgid ""
 "222"
 msgstr ""
 
-#: ../../../cmds/string.rst:221
+#: ../../../cmds/string.rst:222
 msgid "\"replace\" subcommand"
 msgstr ""
 
@@ -917,7 +920,7 @@ msgid ""
 "here"
 msgstr ""
 
-#: ../../../cmds/string.rst:236
+#: ../../../cmds/string.rst:237
 msgid "\"split\" and \"split0\" subcommands"
 msgstr ""
 
@@ -1016,7 +1019,7 @@ msgid ""
 "alpha\\ngamma"
 msgstr ""
 
-#: ../../../cmds/string.rst:254
+#: ../../../cmds/string.rst:255
 msgid "\"sub\" subcommand"
 msgstr ""
 
@@ -1064,7 +1067,7 @@ msgid ""
 "c"
 msgstr ""
 
-#: ../../../cmds/string.rst:272
+#: ../../../cmds/string.rst:273
 msgid "\"trim\" subcommand"
 msgstr ""
 
@@ -1103,7 +1106,7 @@ msgid ""
 "zan"
 msgstr ""
 
-#: ../../../cmds/string.rst:290
+#: ../../../cmds/string.rst:291
 msgid "\"upper\" subcommand"
 msgstr ""
 
@@ -1119,18 +1122,18 @@ msgid ""
 "already uppercase."
 msgstr ""
 
-#: ../../../cmds/string.rst:305
+#: ../../../cmds/string.rst:306
 msgid "Regular Expressions"
 msgstr ""
 
-#: ../../../cmds/string.rst:307
+#: ../../../cmds/string.rst:308
 msgid ""
 "Both the ``match`` and ``replace`` subcommand support regular expressions "
 "when used with the **-r** or **--regex** option. The dialect is that of "
 "PCRE2."
 msgstr ""
 
-#: ../../../cmds/string.rst:309
+#: ../../../cmds/string.rst:310
 msgid ""
 "In general, special characters are special by default, so ``a+`` matches one "
 "or more \"a\"s, while ``a\\+`` matches an \"a\" and then a \"+\". ``(a+)`` "
@@ -1140,194 +1143,194 @@ msgid ""
 "``\\1``) refers back to groups."
 msgstr ""
 
-#: ../../../cmds/string.rst:311
+#: ../../../cmds/string.rst:312
 msgid "Some features include repetitions:"
 msgstr ""
 
-#: ../../../cmds/string.rst:313
+#: ../../../cmds/string.rst:314
 msgid "``*`` refers to 0 or more repetitions of the previous expression"
 msgstr ""
 
-#: ../../../cmds/string.rst:314
+#: ../../../cmds/string.rst:315
 msgid "``+`` 1 or more"
 msgstr ""
 
-#: ../../../cmds/string.rst:315
+#: ../../../cmds/string.rst:316
 msgid "``?`` 0 or 1."
 msgstr ""
 
-#: ../../../cmds/string.rst:316
+#: ../../../cmds/string.rst:317
 msgid "``{n}`` to exactly n (where n is a number)"
 msgstr ""
 
-#: ../../../cmds/string.rst:317
+#: ../../../cmds/string.rst:318
 msgid "``{n,m}`` at least n, no more than m."
 msgstr ""
 
-#: ../../../cmds/string.rst:318
+#: ../../../cmds/string.rst:319
 msgid "``{n,}`` n or more"
 msgstr ""
 
-#: ../../../cmds/string.rst:320
+#: ../../../cmds/string.rst:321
 msgid "Character classes, some of the more important:"
 msgstr ""
 
-#: ../../../cmds/string.rst:322
+#: ../../../cmds/string.rst:323
 msgid "``.`` any character except newline"
 msgstr ""
 
-#: ../../../cmds/string.rst:323
+#: ../../../cmds/string.rst:324
 msgid "``\\d`` a decimal digit and ``\\D``, not a decimal digit"
 msgstr ""
 
-#: ../../../cmds/string.rst:324
+#: ../../../cmds/string.rst:325
 msgid "``\\s`` whitespace and ``\\S``, not whitespace"
 msgstr ""
 
-#: ../../../cmds/string.rst:325
+#: ../../../cmds/string.rst:326
 msgid "``\\w`` a \"word\" character and ``\\W``, a \"non-word\" character"
 msgstr ""
 
-#: ../../../cmds/string.rst:326
+#: ../../../cmds/string.rst:327
 msgid "``[...]`` (where \"...\" is some characters) is a character set"
 msgstr ""
 
-#: ../../../cmds/string.rst:327
+#: ../../../cmds/string.rst:328
 msgid "``[^...]`` is the inverse of the given character set"
 msgstr ""
 
-#: ../../../cmds/string.rst:328
+#: ../../../cmds/string.rst:329
 msgid "``[x-y]`` is the range of characters from x-y"
 msgstr ""
 
-#: ../../../cmds/string.rst:329
+#: ../../../cmds/string.rst:330
 msgid "``[[:xxx:]]`` is a named character set"
 msgstr ""
 
-#: ../../../cmds/string.rst:330
+#: ../../../cmds/string.rst:331
 msgid "``[[:^xxx:]]`` is the inverse of a named character set"
 msgstr ""
 
-#: ../../../cmds/string.rst:331
+#: ../../../cmds/string.rst:332
 msgid "``[[:alnum:]]``  : \"alphanumeric\""
 msgstr ""
 
-#: ../../../cmds/string.rst:332
+#: ../../../cmds/string.rst:333
 msgid "``[[:alpha:]]``  : \"alphabetic\""
 msgstr ""
 
-#: ../../../cmds/string.rst:333
+#: ../../../cmds/string.rst:334
 msgid "``[[:ascii:]]``  : \"0-127\""
 msgstr ""
 
-#: ../../../cmds/string.rst:334
+#: ../../../cmds/string.rst:335
 msgid "``[[:blank:]]``  : \"space or tab\""
 msgstr ""
 
-#: ../../../cmds/string.rst:335
+#: ../../../cmds/string.rst:336
 msgid "``[[:cntrl:]]``  : \"control character\""
 msgstr ""
 
-#: ../../../cmds/string.rst:336
+#: ../../../cmds/string.rst:337
 msgid "``[[:digit:]]``  : \"decimal digit\""
 msgstr ""
 
-#: ../../../cmds/string.rst:337
+#: ../../../cmds/string.rst:338
 msgid "``[[:graph:]]``  : \"printing, excluding space\""
 msgstr ""
 
-#: ../../../cmds/string.rst:338
+#: ../../../cmds/string.rst:339
 msgid "``[[:lower:]]``  : \"lower case letter\""
 msgstr ""
 
-#: ../../../cmds/string.rst:339
+#: ../../../cmds/string.rst:340
 msgid "``[[:print:]]``  : \"printing, including space\""
 msgstr ""
 
-#: ../../../cmds/string.rst:340
+#: ../../../cmds/string.rst:341
 msgid "``[[:punct:]]``  : \"printing, excluding alphanumeric\""
 msgstr ""
 
-#: ../../../cmds/string.rst:341
+#: ../../../cmds/string.rst:342
 msgid "``[[:space:]]``  : \"white space\""
 msgstr ""
 
-#: ../../../cmds/string.rst:342
+#: ../../../cmds/string.rst:343
 msgid "``[[:upper:]]``  : \"upper case letter\""
 msgstr ""
 
-#: ../../../cmds/string.rst:343
+#: ../../../cmds/string.rst:344
 msgid "``[[:word:]]``   : \"same as \\w\""
 msgstr ""
 
-#: ../../../cmds/string.rst:344
+#: ../../../cmds/string.rst:345
 msgid "``[[:xdigit:]]`` : \"hexadecimal digit\""
 msgstr ""
 
-#: ../../../cmds/string.rst:346
+#: ../../../cmds/string.rst:347
 msgid "Groups:"
 msgstr ""
 
-#: ../../../cmds/string.rst:348
+#: ../../../cmds/string.rst:349
 msgid "``(...)`` is a capturing group"
 msgstr ""
 
-#: ../../../cmds/string.rst:349
+#: ../../../cmds/string.rst:350
 msgid "``(?:...)`` is a non-capturing group"
 msgstr ""
 
-#: ../../../cmds/string.rst:350
+#: ../../../cmds/string.rst:351
 msgid ""
 "``\\n`` is a backreference (where n is the number of the group, starting "
 "with 1)"
 msgstr ""
 
-#: ../../../cmds/string.rst:351
+#: ../../../cmds/string.rst:352
 msgid ""
 "``$n`` is a reference from the replacement expression to a group in the "
 "match expression."
 msgstr ""
 
-#: ../../../cmds/string.rst:353
+#: ../../../cmds/string.rst:354
 msgid "And some other things:"
 msgstr ""
 
-#: ../../../cmds/string.rst:355
+#: ../../../cmds/string.rst:356
 msgid "``\\b`` denotes a word boundary, ``\\B`` is not a word boundary."
 msgstr ""
 
-#: ../../../cmds/string.rst:356
+#: ../../../cmds/string.rst:357
 msgid "``^`` is the start of the string or line, ``$`` the end."
 msgstr ""
 
-#: ../../../cmds/string.rst:357
+#: ../../../cmds/string.rst:358
 msgid "``|`` is \"alternation\", i.e. the \"or\"."
 msgstr ""
 
-#: ../../../cmds/string.rst:360
+#: ../../../cmds/string.rst:361
 msgid "Comparison to other tools"
 msgstr ""
 
-#: ../../../cmds/string.rst:362
+#: ../../../cmds/string.rst:363
 msgid ""
 "Most operations ``string`` supports can also be done by external tools. Some "
 "of these include ``grep``, ``sed`` and ``cut``."
 msgstr ""
 
-#: ../../../cmds/string.rst:364
+#: ../../../cmds/string.rst:365
 msgid ""
 "If you are familiar with these, it is useful to know how ``string`` differs "
 "from them."
 msgstr ""
 
-#: ../../../cmds/string.rst:366
+#: ../../../cmds/string.rst:367
 msgid ""
 "In contrast to these classics, ``string`` reads input either from stdin or "
 "as arguments. ``string`` also does not deal with files, so it requires "
 "redirections to be used with them."
 msgstr ""
 
-#: ../../../cmds/string.rst:368
+#: ../../../cmds/string.rst:369
 msgid ""
 "In contrast to ``grep``, ``string``'s ``match`` defaults to glob-mode, while "
 "``replace`` defaults to literal matching. If set to regex-mode, they use "
@@ -1336,14 +1339,14 @@ msgid ""
 "``-o`` (use **--entire** to enable grep-like behavior)."
 msgstr ""
 
-#: ../../../cmds/string.rst:370
+#: ../../../cmds/string.rst:371
 msgid ""
 "Like ``sed``'s ``s/old/new/`` command, ``string replace`` still prints "
 "strings that don't match. ``sed``'s ``-n`` in combination with a ``/p`` "
 "modifier or command is like ``string replace -f``."
 msgstr ""
 
-#: ../../../cmds/string.rst:372
+#: ../../../cmds/string.rst:373
 msgid ""
 "``string split somedelimiter`` is a replacement for ``tr somedelimiter \\n``."
 msgstr ""

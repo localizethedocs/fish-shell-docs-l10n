@@ -47,9 +47,9 @@
     "branch" : "master",
     "commit" : 
     {
-      "date" : "2026-11-21 13:17:40 +0800",
-      "hash" : "bc93a5b80e72b02c9b33237e55e29a82077d3372",
-      "title" : "Cargo.toml: remove unused crate"
+      "date" : "2026-12-04 23:56:36 +0800",
+      "hash" : "be73ed4957fa0f831638c58e3b35ddfccaae4ce1",
+      "title" : "update translations"
     }
   },
   "type" : "branch",
