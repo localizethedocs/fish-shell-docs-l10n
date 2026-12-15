@@ -47,9 +47,9 @@
     "branch" : "master",
     "commit" : 
     {
-      "date" : "2026-11-21 13:17:40 +0800",
-      "hash" : "bc93a5b80e72b02c9b33237e55e29a82077d3372",
-      "title" : "Cargo.toml: remove unused crate"
+      "date" : "2026-12-08 09:29:52 +0800",
+      "hash" : "96ff93db77eb6e3dab76274d92ccc04fb7728d3f",
+      "title" : "Add note on AI/LLM policy to pull request template"
     }
   },
   "type" : "branch",
