@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fish-shell 4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-06 09:46+0000\n"
+"POT-Creation-Date: 2026-12-21 18:15+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -42,24 +42,31 @@ msgid ""
 msgstr ""
 
 #: ../../../cmds/not.rst:18
-msgid "Some other shells only support the ``!`` alias."
+msgid ""
+"In order to make it possible for the original status of the command to be "
+"recovered, ``not`` does not affect the ``$pipestatus`` environment variable. "
+"It only affects ``$status``."
 msgstr ""
 
 #: ../../../cmds/not.rst:20
+msgid "Some other shells only support the ``!`` alias."
+msgstr ""
+
+#: ../../../cmds/not.rst:22
 msgid "The **-h** or **--help** option displays help about using this command."
 msgstr ""
 
-#: ../../../cmds/not.rst:23
+#: ../../../cmds/not.rst:25
 msgid "Example"
 msgstr ""
 
-#: ../../../cmds/not.rst:25
+#: ../../../cmds/not.rst:27
 msgid ""
 "The following code reports an error and exits if no file named spoon can be "
 "found."
 msgstr ""
 
-#: ../../../cmds/not.rst:31
+#: ../../../cmds/not.rst:33
 msgid ""
 "if not test -f spoon\n"
 "    echo There is no spoon\n"
