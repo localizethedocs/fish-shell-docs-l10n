@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fish-shell 4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-14 15:27+0000\n"
+"POT-Creation-Date: 2026-12-21 18:15+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -54,32 +54,35 @@ msgstr ""
 
 #: ../../../cmds/set_color.rst:23
 msgid ""
-"**black**, **red**, **green**, **yellow**, **blue**, **magenta**, **cyan**, "
-"**white**"
+"**black**, **red**, **green**, **yellow** (**brown**), **blue**, **magenta** "
+"(**purple**), **cyan**, **white** (**grey**)"
 msgstr ""
 
 #: ../../../cmds/set_color.rst:24
 msgid ""
-"**brblack**, **brred**, **brgreen**, **bryellow**, **brblue**, "
-"**brmagenta**, **brcyan**, **brwhite**"
+"**brblack** (**brgrey**), **brred**, **brgreen**, **bryellow** "
+"(**brbrown**), **brblue**, **brmagenta** (**brpurple**), **brcyan**, "
+"**brwhite**"
 msgstr ""
 
 #: ../../../cmds/set_color.rst:26
 msgid ""
 "The *br*- (as in 'bright') forms are full-brightness variants of the 8 "
 "standard-brightness colors on many terminals. **brblack** has higher "
-"brightness than **black** - towards gray."
+"brightness than **black** - towards gray. Colors in parentheses are aliases. "
+"Note that the names are based on the 16-color palette standard hues, which "
+"may not match the palette used by the terminal, depending on its theme."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:28
+#: ../../../cmds/set_color.rst:29
 msgid ""
 "An RGB value with three or six hex digits, such as A0FF33 or f2f can be "
-"used. A three digit value is equivalent to specifying each digit twice; e."
-"g., ``set_color 2BC`` is the same as ``set_color 22BBCC``. Hexadecimal RGB "
+"used. A three digit value is equivalent to specifying each digit twice; "
+"e.g., ``set_color 2BC`` is the same as ``set_color 22BBCC``. Hexadecimal RGB "
 "values can be in lower or uppercase."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:32
+#: ../../../cmds/set_color.rst:33
 msgid ""
 "If :envvar:`fish_term24bit` is set to 0, fish will translate RGB values to "
 "the nearest color on the 256-color palette. If :envvar:`fish_term256` is "
@@ -88,22 +91,22 @@ msgid ""
 "that indicate the color support mode in use."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:36
+#: ../../../cmds/set_color.rst:37
 msgid ""
 "If multiple colors are specified, fish prefers the first RGB one. However "
 "if :envvar:`fish_term256` is set to 0, fish prefers the first named color "
 "specified."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:39
+#: ../../../cmds/set_color.rst:40
 msgid "The following options are available:"
 msgstr ""
 
-#: ../../../cmds/set_color.rst:41
+#: ../../../cmds/set_color.rst:42
 msgid "**-f** or **--foreground** *COLOR*"
 msgstr ""
 
-#: ../../../cmds/set_color.rst:42
+#: ../../../cmds/set_color.rst:43
 msgid ""
 "Sets the foreground color. This is equivalent to calling ``set_color COLOR`` "
 "with the exception that the keyword **normal** will only reset the "
@@ -111,88 +114,88 @@ msgid ""
 "be used with *VALUE* or **--print-colors**."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:46
+#: ../../../cmds/set_color.rst:47
 msgid "**-b** or **--background** *COLOR*"
 msgstr ""
 
-#: ../../../cmds/set_color.rst:47
+#: ../../../cmds/set_color.rst:48
 msgid "Sets the background color."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:49
+#: ../../../cmds/set_color.rst:50
 msgid "**--underline-color** *COLOR*"
 msgstr ""
 
-#: ../../../cmds/set_color.rst:50
+#: ../../../cmds/set_color.rst:51
 msgid "Set the underline color."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:52
+#: ../../../cmds/set_color.rst:53
 msgid "**-c** or **--print-colors**"
 msgstr ""
 
-#: ../../../cmds/set_color.rst:53
+#: ../../../cmds/set_color.rst:54
 msgid ""
 "Prints the given colors or a colored list of the 16 named colors. It cannot "
 "be used with **--foreground**."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:56
+#: ../../../cmds/set_color.rst:57
 msgid "**-o** or **--bold**"
 msgstr ""
 
-#: ../../../cmds/set_color.rst:57
+#: ../../../cmds/set_color.rst:58
 msgid "Sets bold mode."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:59
+#: ../../../cmds/set_color.rst:60
 msgid "**-d** or **--dim**"
 msgstr ""
 
-#: ../../../cmds/set_color.rst:60
+#: ../../../cmds/set_color.rst:61
 msgid "Sets dim mode."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:62
+#: ../../../cmds/set_color.rst:63
 msgid "**-i** or **--italics**, or **-iSTATE** or **--italics=STATE**"
 msgstr ""
 
-#: ../../../cmds/set_color.rst:63
+#: ../../../cmds/set_color.rst:64
 msgid "Sets italics mode. The state can be **on** (default), or **off**."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:65
+#: ../../../cmds/set_color.rst:66
 msgid "**-r** or **--reverse**, or **-rSTATE** or **--reverse=STATE**"
 msgstr ""
 
-#: ../../../cmds/set_color.rst:66
+#: ../../../cmds/set_color.rst:67
 msgid "Sets reverse mode. The state can be **on** (default), or **off**."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:68
+#: ../../../cmds/set_color.rst:69
 msgid ""
 "**-s** or **--strikethrough**, or **-sSTATE** or **--strikethrough=STATE**"
 msgstr ""
 
-#: ../../../cmds/set_color.rst:69
+#: ../../../cmds/set_color.rst:70
 msgid "Sets strikethrough mode. The state can be **on** (default), or **off**."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:71
+#: ../../../cmds/set_color.rst:72
 msgid "**-u** or **--underline**, or **-uSTYLE** or **--underline=STYLE**"
 msgstr ""
 
-#: ../../../cmds/set_color.rst:72
+#: ../../../cmds/set_color.rst:73
 msgid ""
 "Set the underline mode; supported styles are **single** (default), "
 "**double**, **curly**, **dotted**, **dashed** and **off**."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:74
+#: ../../../cmds/set_color.rst:75
 msgid "**--reset**"
 msgstr ""
 
-#: ../../../cmds/set_color.rst:75
+#: ../../../cmds/set_color.rst:76
 msgid ""
 "Reset the text formatting to the terminal defaults before applying the new "
 "colors and modes. This is equivalent to calling ``set_color normal`` except "
@@ -200,11 +203,11 @@ msgid ""
 "``set_color --reset green``)"
 msgstr ""
 
-#: ../../../cmds/set_color.rst:78
+#: ../../../cmds/set_color.rst:79
 msgid "**--theme=THEME**"
 msgstr ""
 
-#: ../../../cmds/set_color.rst:79
+#: ../../../cmds/set_color.rst:80
 msgid ""
 "Ignored. :ref:`Color variables <variables-color>` that contain only this "
 "option are treated like missing / empty color variables, i.e. fish will use "
@@ -215,37 +218,37 @@ msgid ""
 "update color variables whenever :envvar:`fish_terminal_color_theme` changes."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:87
+#: ../../../cmds/set_color.rst:88
 msgid "**-h** or **--help**"
 msgstr ""
 
-#: ../../../cmds/set_color.rst:88
+#: ../../../cmds/set_color.rst:89
 msgid "Displays help about using this command."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:91
+#: ../../../cmds/set_color.rst:92
 msgid "Notes"
 msgstr ""
 
-#: ../../../cmds/set_color.rst:93
+#: ../../../cmds/set_color.rst:94
 msgid ""
 "Using ``set_color normal`` will reset all colors and modes to the terminal's "
 "default."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:94
+#: ../../../cmds/set_color.rst:95
 msgid ""
 "In contrast, ``set_color --foreground normal`` will only reset the "
 "foreground color and leave all the other colors and modes unchanged."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:95
+#: ../../../cmds/set_color.rst:96
 msgid ""
 "Because of the risk of confusion, ``set_color --reset`` is recommended over "
 "``set_color normal``."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:96
+#: ../../../cmds/set_color.rst:97
 msgid ""
 "Setting the background color only affects subsequently written characters. "
 "fish provides no way to set the background color for the entire terminal "
@@ -254,13 +257,13 @@ msgid ""
 "provides. Look for a config option."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:97
+#: ../../../cmds/set_color.rst:98
 msgid ""
 "Some terminals use the ``--bold`` escape sequence to switch to a brighter "
 "color set rather than increasing the weight of text."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:98
+#: ../../../cmds/set_color.rst:99
 msgid ""
 "If you use ``set_color`` in a command substitution or a pipe, these "
 "characters will also be captured. This may or may not be desirable. Checking "
@@ -268,11 +271,11 @@ msgid ""
 "useful to decide not to colorize output in a script."
 msgstr ""
 
-#: ../../../cmds/set_color.rst:103
+#: ../../../cmds/set_color.rst:104
 msgid "Examples"
 msgstr ""
 
-#: ../../../cmds/set_color.rst:108
+#: ../../../cmds/set_color.rst:109
 msgid ""
 "set_color red; echo \"Roses are red\"\n"
 "set_color blue; echo \"Violets are blue\"\n"
