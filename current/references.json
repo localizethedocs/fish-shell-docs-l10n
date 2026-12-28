@@ -47,9 +47,9 @@
     "branch" : "master",
     "commit" : 
     {
-      "date" : "2026-11-21 13:17:40 +0800",
-      "hash" : "bc93a5b80e72b02c9b33237e55e29a82077d3372",
-      "title" : "Cargo.toml: remove unused crate"
+      "date" : "2026-12-23 08:49:29 +0100",
+      "hash" : "f3a384229114c3802675fef4cdfe99013ddece04",
+      "title" : "Fix static linux builds on SandyBridge CPUs"
     }
   },
   "type" : "branch",
